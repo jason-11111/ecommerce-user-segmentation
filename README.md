@@ -23,7 +23,13 @@
 
 ## 数据可视化
 
-![消费贡献分析](ecommerce-user-segmentation/figures/02_contribution.png)
+### 1. 用户消费金额分布
+
+![用户消费金额分布](./ecommerce-user-segmentation/figures/01_spending_distribution.png)
+
+### 2. 用户累计消费贡献分析
+
+![用户累计消费贡献分析](./ecommerce-user-segmentation/figures/02_contribution.png)
 
 ## 完整项目
 
